@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" width="64" height="64" alt="Flowmark logo">
+
 # Flowmark
 
 [![CI](https://github.com/daniel100097/flowmark/actions/workflows/ci.yml/badge.svg)](https://github.com/daniel100097/flowmark/actions/workflows/ci.yml)
